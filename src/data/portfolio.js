@@ -66,7 +66,7 @@ export const projects = [
   {
     title: "SASB",
     description:
-      "An English hymnal mobile app for Salvation Army Church",
+      "An English hymnal mobile app for Salvation Army Church.",
     tags: ["Flutter"],
     github: "https://github.com/edwintenagyei367/SASB",
     live: null,
@@ -75,7 +75,7 @@ export const projects = [
    {
     title: "Face Recognition and Thermal Scan",
     description:
-      "Android Mobile Application for Face Recognition and Thermal Scan",
+      "Android Mobile Application for Face Recognition and Thermal Scan.",
     tags: ["Android ", "TensorFlow", "Python", "Rest API"],
     github: null,
     live: null,
@@ -84,7 +84,7 @@ export const projects = [
   {
     title: "Human Action Detection Platform",
     description:
-      "Web application for detecting and localising human actions in video",
+      "Web application for detecting and localising human actions in video.",
     tags: ["Flask ","Pytorch"],
     github: null,
     live: null,
