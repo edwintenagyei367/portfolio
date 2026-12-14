@@ -34,7 +34,7 @@ export const skills = [
   // },
   {
     category: "Software Development",
-    items: ["Android", "Java/Kotlin", "Flutter", "JavaScript", "React", "FastAPI", "Flask", "Django", "PostgreSQL", "REST APIs",
+    items: ["Android", "Java/Kotlin", "Flutter", "JavaScript", "React", "FastAPI", "Flask", "PostgreSQL", "REST APIs",
     ],
   },
   {
