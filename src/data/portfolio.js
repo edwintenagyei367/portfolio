@@ -39,7 +39,7 @@ export const skills = [
   },
   {
     category: "Cloud & DevOps",
-    items: ["AWS", "Docker", "Git", "Github Actions (CI/CD)"],
+    items: ["AWS", "Docker", "Git", "GitHub Actions (CI/CD)"],
   },
 ];
 
